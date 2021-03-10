@@ -7,6 +7,9 @@ Welcome to the Qualichat Wiki! Here we summarize the Qualichat computing package
 # [Interaction anchorage features](https://github.com/qualichat/frames/projects/1#card-56362316) (code: `qc/anchor`):
 Interaction anchors are announcements for entries and exits in a given thematic frame. The technical features of mediated groups can delimit the textual structure of a linguistic corpus to be analyzed by natural language processing.
 
+# [Authoritarian index feature](https://github.com/qualichat/frames/projects/1#card-56564215) (code: `qc/index`):
+Public opinion in a group can be measured by authoritarian, pluralist, and transcendental typological levels. With this code, the investigator and user will identify the levels of authoritarianism summed up in the amounts of text, links and symbols used, and the speed of interaction. 
+
 # [Human and non-human sharing patterns identification features ](https://github.com/qualichat/frames/projects/1#card-56362518) (code: `qc/bots`): 
 Non-human presence in mediatized groups is more common than we imagine. Qualichat aims to democratize free group discussions by allowing users and researchers to take a true X-ray of the presence of bots in groups. Human patterns are contrasted with bot patterns at a single code.
 
