@@ -1,4 +1,4 @@
-Welcome to the Qualichat Wiki! Here we summarize the Qualichat computing package features to be developed in Python. End-to-end, #OpenDialog #OpenScience for the community. 
+Welcome to the Qualichat Wiki! Here we summarize the Qualichat software features ongoing in Python. End-to-end, #OpenDialog #OpenScience for the community. 
 
 
 ***
