@@ -35,6 +35,6 @@ Qualichat understands those different ways of visualizing quantitative data can 
 # [Sentiments features](https://github.com/qualichat/frames/projects/1#card-56362272) (code: `qc/sentiments/`)
 Laughter, stickers, and emojis can be detected with a simple code command. From a previous list of emotion scales, researchers and users will identify which sentiments are most present in the groups and related variables, either by actor or topic. Searching for emotion symbols related to code variables can also be done. 
 
-# [Preprocessing features](https://github.com/qualichat/frames/projects/1#card-56362241) (code: `qc/fix/`)
+# [Data Preprocessing features](https://github.com/qualichat/frames/projects/1#card-56362241) (code: `qc/data/`)
 This is one of Qualichat's most significant innovations. Data organization from a txt file can be done automatically, correcting line break errors and eventual discontinuities. 
  
